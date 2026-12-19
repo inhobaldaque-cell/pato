@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,60 +46,123 @@
     
         <h2>O campo</h2>
         <p>Descobre como funciona o nosso campo.</p>
-        <span class="cartao-seta">↗</span>
+        <span class="cartao-seta" aria-hidden="true">↗</span>
     </a>
 
     <a href="#a-equipa" class="explicar-cartao cartao-2">
       
         <h2>A equipa</h2>
         <p>Conhece as pessoas por detrás do PATO.</p>
-        <span class="cartao-seta">↗</span>
+        <span class="cartao-seta" aria-hidden="true">↗</span>
     </a>
 
     <a href="#como-ajudar" class="explicar-cartao cartao-3">
     
         <h2>Tu podes ajudar!</h2>
         <p>Há muitas formas de ajudar o PATO a crescer!</p>
-        <span class="cartao-seta">↗</span>
+        <span class="cartao-seta" aria-hidden="true">↗</span>
     </a>
 
 </section>
 
 <!-- O CAMPO -->
-<section id="o-campo" class="explicar-detalhe detalhe-campo">
-    <div class="detalhe-texto">
-        <span>O CAMPO</span>
-        <h2>Como funciona o campo?</h2>
-        <p>Aqui vamos explicar a estrutura do campo, como são os dias, para quem é e o que podem esperar desta experiência.</p>
-    </div>
-    <div class="detalhe-imagem">
-        <img src="images/arvore.jpeg" alt="Fotografia do campo">
+<section id="o-campo" class="detalhe-campo" aria-labelledby="campo-titulo">
+    <div class="detalhe-conteudo campo-conteudo">
+        <div class="campo-texto">
+            <h2 id="campo-titulo">Como funciona um campo de PATO?</h2>
+            <p>Aqui vamos explicar a estrutura do campo, como são os dias, para quem é e o que podem esperar desta experiência.</p>
+        </div>
+        <!-- Substituir pela ilustração da Maria assim que estiver disponível. -->
+        <img class="campo-foto" src="images/arvore.jpeg" alt="Luz a atravessar as copas das árvores do campo" width="1600" height="1066" loading="lazy" decoding="async">
     </div>
 </section>
 
 <!-- A EQUIPA -->
-<section id="a-equipa" class="explicar-detalhe detalhe-equipa">
+<section id="a-equipa" class="detalhe-equipa" aria-labelledby="equipa-titulo">
     <div class="detalhe-texto">
-        <span>A EQUIPA</span>
-        <h2>Quem está por detrás de um campo do PATO?</h2>
-        <p>Este espaço vai apresentar a equipa, as diferentes funções e as pessoas que tornam tudo possível.</p>
+        <h2 id="equipa-titulo">Quem está por detrás de um campo do PATO?</h2>
     </div>
-    <div class="detalhe-imagem">
-        <img src="images/equipa.jpeg" alt="Equipa do PATO">
+    <div class="equipa-patos">
+        <ul class="equipa-par equipa-par-rebeca" role="list">
+            <li class="equipa-pato pato-rebeca">
+                <div class="equipa-retrato">
+                    <img src="images/Rebeca_nobg.png" alt="" width="300" height="453" loading="lazy" decoding="async">
+                </div>
+                <h3>Rebeca</h3>
+                <p>[Mini descrição e papel no campo]</p>
+            </li>
+            <li class="equipa-pato pato-lili">
+                <div class="equipa-retrato">
+                    <img src="images/Lili_nobg.png" alt="" width="432" height="422" loading="lazy" decoding="async">
+                </div>
+                <h3>Lili</h3>
+                <p>[Mini descrição e papel no campo]</p>
+            </li>
+        </ul>
+        <ul class="equipa-par equipa-par-roger" role="list">
+            <li class="equipa-pato pato-roger">
+                <div class="equipa-retrato">
+                    <img src="images/Roger_nobg.png" alt="" width="291" height="479" loading="lazy" decoding="async">
+                </div>
+                <h3>Róger</h3>
+                <p>[Mini descrição e papel no campo]</p>
+            </li>
+            <li class="equipa-pato pato-luis">
+                <div class="equipa-retrato">
+                    <img src="images/Luis_nobg.png" alt="" width="276" height="448" loading="lazy" decoding="async">
+                </div>
+                <h3>Luís</h3>
+                <p>[Mini descrição e papel no campo]</p>
+            </li>
+        </ul>
+        <ul class="equipa-par equipa-par-amelia" role="list">
+            <li class="equipa-pato pato-amelia">
+                <div class="equipa-retrato">
+                    <img src="images/Dona_Amelia_nobg.png" alt="" width="322" height="473" loading="lazy" decoding="async">
+                </div>
+                <h3>Dona Amélia</h3>
+                <p>[Mini descrição e papel no campo]</p>
+            </li>
+            <li class="equipa-pato pato-carlos">
+                <div class="equipa-retrato">
+                    <img src="images/Tios_Carlos_nobg.png" alt="" width="371" height="422" loading="lazy" decoding="async">
+                </div>
+                <h3>Tios Carlos</h3>
+                <p>[Mini descrição e papel no campo]</p>
+            </li>
+        </ul>
     </div>
+    <figure class="equipa-trindade">
+        <img src="images/Patissima_Trindade_nobg.png" alt="Três patos de óculos de sol" width="730" height="502" loading="lazy" decoding="async">
+        <figcaption>
+            <h3>Patíssima Trindade</h3>
+            <p>[Mini descrição]</p>
+        </figcaption>
+    </figure>
 </section>
 
 <!-- COMO AJUDAR -->
-<section id="como-ajudar" class="explicar-detalhe detalhe-ajudar">
-    <div class="detalhe-texto">
-        <span>COMO AJUDAR?</span>
-        <h2>Queres dar uma asa?</h2>
-        <p>Aqui vamos explicar as diferentes formas de contribuir para o projeto PATO.</p>
-   </div>
-    <div class="detalhe-imagem">
-        <img src="images/roda2.jpg" alt="Equipa do PATO">
+<section id="como-ajudar" class="detalhe-ajudar" aria-labelledby="apoio-titulo">
+    <div class="detalhe-conteudo detalhe-apoio">
+        <h2 id="apoio-titulo">Queres dar uma asa?</h2>
+        <ul class="formas-de-ajudar" role="list">
+            <li>
+                <h3>Faz um donativo</h3>
+                <p>Contribui para ajudar o PATO a crescer.</p>
+            </li>
+            <li>
+                <h3>Partilha o projeto</h3>
+                <p>Envia o site a amigos e a quem possa querer conhecer o campo.</p>
+            </li>
+            <li>
+                <h3>Sugere outra forma de ajudar</h3>
+                <p>Fala connosco se tens uma ideia ou gostavas de colaborar.</p>
+            </li>
+        </ul>
+        <a class="detalhe-botao apoio-campanha" href="mailto:campoopato.info@gmail.com">Falar com a equipa</a>
     </div>
 </section>
+<!-- A divisória da Maria entra entre o bloco coral e o rodapé verde. -->
 
 
 </main>
